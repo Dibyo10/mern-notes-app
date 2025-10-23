@@ -1,11 +1,11 @@
 # MERN Notes App
 
-A simple yet robust note-taking application built using the MERN stack (MongoDB, Express.js, React.js, Node.js). This project showcases essential skills required for modern fullstack web development and emphasizes authentication, CRUD operations, protected API endpoints, efficient state management, and clean UI/UX design.
+A simple yet robust note-taking application built using the MERN stack (MongoDB, Express.js, React.js, Node.js). This project showcases essential skills required for modern fullstack web development.
 
 LIVE DEMO: https://mern-notes-app-12s7.onrender.com
 
 IMPORTANT — Manual Build Declaration
-This project was developed entirely manually by the maintainer (Dibyo10) without the use of any AI tools, code generators, or automated assistants. Every line of code, configuration, and documentation was written and reviewed by the developer by hand.
+This project was developed entirely manually by the maintainer (Dibyo10) without the use of any AI tools, code generators, or automated assistants. Every line of code, configuration, and documentation in this repository was written and reviewed by the maintainer.
 
 ## Features
 
@@ -33,7 +33,7 @@ This project was developed entirely manually by the maintainer (Dibyo10) without
 
 ## Tech Stack
 
-- Frontend: React, React Router, Axios
+- Frontend: React, React Router, Axios, Vite
 - Backend: Node.js, Express, Mongoose
 - Database: MongoDB
 - Authentication: JWT, bcryptjs
@@ -41,22 +41,28 @@ This project was developed entirely manually by the maintainer (Dibyo10) without
 
 ## Project Structure
 
+The project structure shown below reflects the repository layout and common files found in each folder. File names may vary slightly in your copy; check the repository for exact filenames.
+
 mern-notes-app/
-│
-├── backend/              # Node/Express API server
-│   ├── config/           # DB connection setup
-│   ├── middleware/       # Auth protection middleware
-│   ├── models/           # Mongoose schemas for Notes/User
-│   ├── routes/           # Auth and Notes route handlers
-│   └── server.js         # Entry point for backend server
-│
-├── frontend/             # React client app
+├── backend/                # Node/Express API server
+│   ├── config/             # DB connection setup (e.g. db.js)
+│   ├── middleware/         # Auth protection middleware (e.g. auth.js)
+│   ├── models/             # Mongoose schemas (User.js, Note.js)
+│   ├── routes/             # Auth and Notes route handlers (users.js, notes.js)
+│   ├── .env.example        # Example environment variables
+│   ├── package.json
+│   └── server.js           # Entry point for backend server
+├── frontend/               # React client app (Vite)
+│   ├── public/             # Static assets
 │   ├── src/
-│       ├── components/   # Core UI components (Home, Login, Register, Navbar, NoteModal)
-│       ├── App.jsx       # Main routing and state logic
-│       └── main.jsx      # React DOM rendering
-│
-└── .gitignore
+│   │   ├── components/     # Core UI components (Navbar, NoteModal, etc.)
+│   │   ├── pages/          # Page-level components (Home, Login, Register)
+│   │   ├── App.jsx         # Main routing and state logic
+│   │   └── main.jsx        # React DOM rendering
+│   ├── package.json
+│   └── vite.config.js
+├── .gitignore
+└── README.md
 
 ## Getting Started (Run Locally)
 
@@ -95,7 +101,7 @@ mern-notes-app/
      npm run dev
      ```
 
-The frontend typically runs on http://localhost:5173 (or the port shown by your dev server) and the backend on http://localhost:5000 (or the PORT in your `.env`). You can also view the live deployment at https://mern-notes-app-12s7.onrender.com.
+The frontend typically runs on http://localhost:5173 (or the port shown by your dev server) and the backend on http://localhost:5000 (or the PORT in your `.env`). You can also view the live deployment at the link above.
 
 ## API Overview
 
@@ -116,14 +122,12 @@ The frontend typically runs on http://localhost:5173 (or the port shown by your 
 - Protected routes use middleware to validate JWTs and attach the user to requests.
 - Frontend stores the JWT in localStorage for session persistence and sends it via Authorization headers using Axios.
 - Client-side search/filtering is implemented for quick note lookup.
-- The codebase was structured deliberately to be modular and easy to extend or audit.
+- The codebase is structured to be modular and easy to extend or audit.
 
 ## Why this Project Emphasizes Manual Work
 
 - Every component, route, schema, middleware, and deployment step was implemented manually with deliberate design decisions.
 - No AI-assisted code generation or AI-based refactoring tools were used at any stage of development.
 - The repository and docs are the result of hands-on development practices, testing, and iterative improvement by the maintainer.
-
-
 
 Thank you for checking out the MERN Notes App. The live demo is available at https://mern-notes-app-12s7.onrender.com
